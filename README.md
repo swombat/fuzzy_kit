@@ -5,6 +5,7 @@ This is an AppKit inspired by Fizzy. It is a Rails 8.1 application using Ruby 3.
 ## Features (done):
 
 - Lucide icons
+- Nice Partials (enhanced partials with named content areas)
 
 ## Features (todo):
 

@@ -45,6 +45,9 @@ gem "image_processing", "~> 1.2"
 # Lucide icons for Rails [https://github.com/heyvito/lucide-rails]
 gem "lucide-rails"
 
+# Enhanced partials with named content areas [https://github.com/bullet-train-co/nice_partials]
+gem "nice_partials"
+
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
   gem "debug", platforms: %i[ mri windows ], require: "debug/prelude"
