@@ -6,6 +6,7 @@ This directory contains Rails architectural patterns extracted from the Fizzy co
 
 | File | When to Load |
 |------|--------------|
+| `authentication-spec.md` | **Implementing** auth system (exact classes, schemas, code) |
 | `multi-tenant-authentication.md` | Building auth, accounts, teams, or user management |
 | `domain-driven-design.md` | Structuring models, controllers, or business logic |
 | `restful-resource-design.md` | Designing routes or controllers |
@@ -21,6 +22,9 @@ This directory contains Rails architectural patterns extracted from the Fizzy co
 | `testing-philosophy.md` | Test strategy, fixtures, VCR |
 
 ## Document Summaries
+
+### authentication-spec.md
+**Implementation specification** with exact class names, database schemas, and working code. Includes: Identity, Session, MagicLink, User, Account models; Authentication and Authorization concerns; SessionsController, MagicLinksController, SignupsController; AccountSlug middleware; routes and mailer. Use this when building an auth system from scratch.
 
 ### multi-tenant-authentication.md
 Core multi-tenancy architecture. Separates Identity (global, email-based authentication) from User (per-account membership and authorization). Covers URL-based tenancy with path prefixes, magic link passwordless auth, session management, role hierarchy (owner/admin/member), and resource-level access control. Load this first when building any multi-tenant SaaS.
