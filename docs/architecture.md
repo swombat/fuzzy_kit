@@ -43,4 +43,12 @@ Using Solid Cache for application caching.
 
 ## External Integrations
 
-[TODO: Document third-party services as they're added]
+### Icons: Lucide
+
+Using [lucide-rails](https://github.com/heyvito/lucide-rails) for SVG icons.
+
+```erb
+<%= lucide_icon("icon-name", class: "w-6 h-6 text-gray-500") %>
+```
+
+Browse icons at https://lucide.dev/icons

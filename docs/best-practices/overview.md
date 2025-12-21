@@ -19,7 +19,6 @@ This directory contains Rails architectural patterns extracted from the Fizzy co
 | `user-profiles-and-avatars.md` | Avatars, timezones, user preferences, light/dark mode |
 | `view-layer-philosophy.md` | Partials, helpers, presenters |
 | `testing-philosophy.md` | Test strategy, fixtures, VCR |
-| `advanced-rails-patterns.md` | Background jobs, webhooks, search, UUIDs, misc patterns |
 
 ## Document Summaries
 
@@ -61,6 +60,3 @@ Partials for reusable markup, helpers for logic in views, presenters rarely. Cov
 
 ### testing-philosophy.md
 Thorough testing with AI assistance. Integrated tests over mocks, fixtures over factories, VCR for external services. Covers what to test (happy paths, errors, auth boundaries), avoiding system tests, and the confidence-through-thoroughness philosophy.
-
-### advanced-rails-patterns.md
-Miscellaneous sophisticated patterns: background job context serialization for multi-tenancy, storage ledger with materialized balances, sharded full-text search, webhook SSRF protection, notification bundling, base36 UUIDs, timezone cookies, database portability helpers, async exports.

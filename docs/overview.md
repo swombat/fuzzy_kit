@@ -28,6 +28,7 @@ bin/dev      # Start development server (runs on http://localhost:3333)
 - **Frontend**: Hotwire (Turbo + Stimulus), Tailwind CSS
 - **Database**: PostgreSQL
 - **JavaScript**: importmap-rails
+- **Icons**: Lucide (via lucide-rails)
 - **Background Jobs**: Solid Queue
 - **Cache**: Solid Cache
 - **WebSockets**: Solid Cable
